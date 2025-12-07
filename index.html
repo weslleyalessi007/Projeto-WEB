@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/b89858a4d7.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+    </header>
+    <main>
+        <ul id="listaPrincipal">
+            <li class="tabela aFazer">
+                <h1>A fazer</h1>
+                <div class="icones">
+                    <button class="mais" id="btMais1">+</button>
+                </div>
+
+                <br>
+                <div id="listaAfazer" class="lista-tarefas"></div>
+
+                <div id="modal" class="modal">
+                    <div class="modal-content">
+                        <span id="fecharModal" class="close">&times;</span>
+
+                        <h2>Nova tarefa</h2>
+
+                        <label>Título:</label>
+                        <input type="text" id="tituloTarefa">
+
+                        <label>Descrição:</label>
+                        <input type="text" id="descTarefa">
+                        <label>Data de vencimento:</label>
+                        <input type="date" id="dataTarefa">
+                        <div class="prioridade">
+                            <button class="prior" id="p1"></button>
+                            <button class="prior" id="p2"></button>
+                            <button class="prior" id="p3"></button>
+                        </div>
+                        <button id="salvar" class="salvar">Salvar</button>
+                    </div>
+                </div>
+            </li>
+
+            <li class="tabela emProgresso">
+                <h1>Em progresso</h1>
+                <div class="icones">
+                    <button class="mais" id="btMais2">+</button>
+                </div>
+                <div id="listaProgresso" class="lista-tarefas"></div>
+            </li>
+
+            <li class="tabela concluido">
+                <h1>Concluído</h1>
+                <div class="icones">
+                    <button class="mais" id="btMais3">+</button>
+                </div>
+                <div id="listaConcluido" class="lista-tarefas"></div>
+            </li>
+        </ul>
+    </main>
+    <script type="text/javascript" src="script.js"></script>
+</body>
+</html>
